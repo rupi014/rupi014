@@ -72,7 +72,6 @@ Si quieres hablar sobre ciberseguridad, desarrollo web o posibles colaboraciones
 - 🌍 Portfolio: <a href="https://portfolio-rbl.netlify.app/">portfolio-rbl.netlify.app</a>
 - 📧 Email: <a href="mailto:rubens.bali@gmail.com">rubens.bali@gmail.com</a>
 - 🔗 LinkedIn: <a href="https://www.linkedin.com/in/rubensbl/">Rubens Ballester</a> 
-- 🐦 Twitter: <a href="https://twitter.com/rupidev">@rupidev</a>
 
 <br>
 ¡Gracias por visitar mi perfil! 😊
